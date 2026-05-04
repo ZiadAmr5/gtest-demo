@@ -1,0 +1,25 @@
+#include <iostream>
+#include <string>
+#include <gtest\gtest.h>
+using namespace std;
+
+
+string  factors(int num)
+{
+
+    for( int i =2;i<num:i++) //
+    {
+        while(num %i==0)
+        {
+            string res= string(i)+" ";
+            num/=i;
+        }
+    }
+
+}
+
+
+int main()
+{
+    cout<<  factors(60);
+}
